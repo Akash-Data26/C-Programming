@@ -1,0 +1,4 @@
+Enter a number: 10
+10 is Even 
+Enter a number: 7
+7 is Odd
