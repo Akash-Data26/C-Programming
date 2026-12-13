@@ -1,0 +1,47 @@
+Student Management System
+
+About Project
+
+This is a simple Student Management System developed using C Programming Language. It helps users manage student records easily.
+
+Features
+
+- Add Student
+- Display All Students
+- Search Student by Roll Number
+- Update Student Details
+- Delete Student Record
+- Exit Program
+
+Technology Used
+
+- C Programming Language
+- Structures
+- Arrays
+- Functions
+- Switch Case
+- Loops
+
+How to Run
+
+1. Download the source code.
+2. Open it in any C compiler.
+3. Compile the program.
+4. Run the program.
+
+Project Files
+
+- "student_management.c" – Main source code.
+- "output.png" – Program output screenshot.
+
+Output
+
+The program displays a menu where users can add, display, search, update and delete student records.
+
+Developer
+
+Created as a BCA 1st Year C Programming Project.
+
+Note
+
+This project stores student records temporarily in memory. Data is not saved after the program exits.
